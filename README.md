@@ -1,12 +1,44 @@
-# React + Vite
+<img src=".github/banner.webp" alt="Password manager: a full-stack practice app" width="100%">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Password manager
 
-Currently, two official plugins are available:
+**Save, copy, edit and delete logins in one simple page.** A small full-stack project: a React page, an Express server and a MongoDB database that talk to each other.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+> **For learning only.** Passwords are stored as plain text and the server has no sign-in. Do not keep real passwords in it. If you do want a real one, use an established password manager.
 
-## Expanding the ESLint configuration
+## What is inside
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Add a login, show or hide the password, copy any field with one click
+- Edit and delete, with a short message after each action
+- A server with three routes: read, save and delete ([`backend/server.js`](backend/server.js))
+
+## Built with
+
+React, Vite and Tailwind CSS in front. Node.js, Express and MongoDB behind.
+
+## Run it
+
+You need Node.js and MongoDB running on your computer.
+
+```bash
+git clone https://github.com/sakshamXcode/Password-Manager-App.git
+cd Password-Manager-App/backend
+cp .env.example .env
+npm install
+node server.js
+```
+
+Then, in a second window, from the main folder:
+
+```bash
+npm install
+npm run dev
+```
+
+## What I would build next
+
+Encryption in the browser before anything is saved, a sign-in, and one database entry per user.
+
+---
+
+More of my projects, and a small toy version of me that dances: **[sakshamxcode.github.io](https://sakshamxcode.github.io)**
