@@ -12,6 +12,22 @@
 - Edit and delete, with a short message after each action
 - A server with three routes: read, save and delete ([`backend/server.js`](backend/server.js))
 
+## How it works
+
+The whole round trip of a full-stack app, in three files.
+
+<a href=".github/flow.svg"><picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Password manager works: Fill the form, then React checks it, then Express, then MongoDB, then Your list"></picture></a>
+
+<details><summary>The same steps in words, with the files that do them</summary>
+
+1. **Fill the form.** Site, name and password. <sub>you</sub> [`Manager.jsx`](src/components/Manager.jsx)
+2. **React checks it.** At least 4 letters, gives it an id. <sub>screen</sub> [`Manager.jsx`](src/components/Manager.jsx)
+3. **Express.** Three routes: read, save, delete. <sub>server</sub> [`server.js`](backend/server.js)
+4. **MongoDB.** One collection, plain text: practice only. <sub>data</sub> [`server.js`](backend/server.js)
+5. **Your list.** Copy with a click, edit, delete. <sub>screen</sub> [`Manager.jsx`](src/components/Manager.jsx) → step 1 (edit = delete the old, save the new)
+
+</details>
+
 ## Built with
 
 React, Vite and Tailwind CSS in front. Node.js, Express and MongoDB behind.
