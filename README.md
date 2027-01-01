@@ -12,11 +12,19 @@
 - Edit and delete, with a short message after each action
 - A server with three routes: read, save and delete ([`backend/server.js`](backend/server.js))
 
+## See it at work
+
+<picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset=".github/film-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset=".github/film-still.webp"><source media="(max-width: 600px)" srcset=".github/film-phone.webp"><img src=".github/film.webp" width="100%" alt="Password manager. What: A small full-stack app: a form in React, a server in Express, a collection in MongoDB. Why: To understand how a web app really works, you have to build the whole trip once. How: 1. Fill the form. Site, name, password. React checks that nothing is too short. 2. It travels to the database. React sends it to an Express server, and that writes it into MongoDB. 3. Your list comes back. Copy, edit or delete with one click. Made for practice: nothing is encrypted."></picture>
+
+## Who it is for
+
+<picture><source media="(max-width: 600px)" srcset=".github/use-phone.svg"><img src=".github/use.svg" width="100%" alt="Who it is for. Somebody who learns full stack and wants to see all the parts at once. A teacher who needs a small example with a real database. A developer who wants a starting point for a form that saves things."></picture>
+
 ## How it works
 
 The whole round trip of a full-stack app, in three files.
 
-<a href=".github/flow.svg"><picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Password manager works: Fill the form, then React checks it, then Express, then MongoDB, then Your list"></picture></a>
+<picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Password manager works: Fill the form, then React checks it, then Express, then MongoDB, then Your list. One example, Save one login: 1. github.com, sam.roy, a password. 2. Long enough? Then it gets its own id. 3. POST to the server on port 3000. 4. One more document in the collection. 5. The new line is in your list. One click copies it."></picture>
 
 <details><summary>The same steps in words, with the files that do them</summary>
 
